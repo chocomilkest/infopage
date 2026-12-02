@@ -27,6 +27,16 @@ const pseudonym: ProjectData = {
   description: 'alias the game as a local website, runs fully on ur device without any paywalls :3',
   link: github('pseudonym')
 }
+const monochromeMediaControl: ProjectData = {
+  name: 'monochrome-mediacontrol',
+  description: 'cosmic applet to control media playback',
+  link: github('monochrome-mediacontrol')
+}
+const monochromeWorkspaces: ProjectData = {
+  name: 'monochrome-workspaces',
+  description: 'cosmic applet to open and scroll through workspaces',
+  link: github('monochrome-workspaces')
+}
 </script>
 
 <template>
@@ -35,6 +45,8 @@ const pseudonym: ProjectData = {
     <ProjectsBlock :data="updkernel" />
     <ProjectsBlock :data="infoPage" />
     <ProjectsBlock :data="pseudonym" />
+    <ProjectsBlock :data="monochromeMediaControl" />
+    <ProjectsBlock :data="monochromeWorkspaces" />
   </div>
 </template>
 
